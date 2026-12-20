@@ -10,4 +10,4 @@ Tactics only. What a video says (topic, audience, message) lives in each video's
 | `videos/<YYYYMMDD-slug>/` | One video: outline, script, assets, notes. Content lives here. |
 | `skills/` | (later) Claude Code skills adopted after their code is read in full. |
 
-Driven by Aloka (hub in ~/Aloka) or by hand. Started 2026-12-20.
+Driven by an agent hub or by hand. Started 2026-12-20.
