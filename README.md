@@ -6,6 +6,7 @@ Tactics only. What a video says (topic, audience, message) lives in each video's
 | Folder | Holds |
 |---|---|
 | `tactics/` | How to make a video well: gear, recording, editing, pacing, packaging. Each rule cites its source. |
+| `strategy/` | Research and decisions on audience, positioning, idea testing, metrics. Neutral. |
 | `videos/<YYYYMMDD-slug>/` | One video: outline, script, assets, notes. Content lives here. |
 | `skills/` | (later) Claude Code skills adopted after their code is read in full. |
 
